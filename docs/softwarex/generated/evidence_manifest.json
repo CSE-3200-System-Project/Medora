@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0.0",
   "release_identity": {
-    "version": "v1.0.4",
-    "git_commit": "662c0b40f24f7b4ab3b7f89959d1c23743a8c833",
-    "zenodo_doi": "10.5281/zenodo.23105782",
-    "archive_sha256": "3c3add6fa1027782db9b0c98b6f6dd327963deda1ec4cf452c52dae2201714da"
+    "version": "v1.0.5",
+    "git_commit": "f4b393a90d7e3fc0701c82d3c6bd28c41708edb4",
+    "zenodo_doi": "10.5281/zenodo.23108532",
+    "archive_sha256": "81f995e93a5c4555221a5017022657e9795f142e10c64f0c1fc9f4147bb5a05f"
   },
   "artifacts": {
     "docs/softwarex/release_metadata.json": {
-      "sha256": "410588b62a6b7856353e244dbe59c40502267aac5b3a1b98756c4738ad0ac27c",
-      "bytes": 3150
+      "sha256": "5e0a038a9b716634fe152158958b0af0cc7653079cd22c366e13e8f1b160b529",
+      "bytes": 3172
     },
     "tests/benchmarks/provider_manifest.json": {
-      "sha256": "4b74c6e80f2c07db69cc6ea3f2fcee996414357520c233c83da66f872671a071",
-      "bytes": 5380
+      "sha256": "3e9eb33332078ea11323d90f59de720b96c74101b6d7c9ebf43bda0264fc11bf",
+      "bytes": 5566
     },
     "docs/softwarex/generated/safety_results.json": {
       "sha256": "0db1695b2661a4e7e4717bb1f0639b2c1a3cfb0d865bda5bf38b77010f82caf7",
@@ -52,32 +52,32 @@
       "bytes": 4708
     },
     "docs/softwarex/medora_softwarex.tex": {
-      "sha256": "baa84ce64d82fe3aacb3c60f58c9a11c78e8f072372bd464f0c6fc01b59b14d2",
-      "bytes": 41363
+      "sha256": "53a89d44ca2a2ddec07e09cc3cd82becd76b44d60b6e7d4958f0c2322c3bc929",
+      "bytes": 43026
     },
     "docs/softwarex/Medora-Overleaf-First-Submission.tex": {
-      "sha256": "baa84ce64d82fe3aacb3c60f58c9a11c78e8f072372bd464f0c6fc01b59b14d2",
-      "bytes": 41363
+      "sha256": "53a89d44ca2a2ddec07e09cc3cd82becd76b44d60b6e7d4958f0c2322c3bc929",
+      "bytes": 43026
     },
     "docs/softwarex/figures-src/consent_flow.tex": {
       "sha256": "8c278fa65dac41bcbab3c38e181e825171ea88409c8537ab15d73343f73a7a43",
       "bytes": 1300
     },
     "docs/REPRODUCING.md": {
-      "sha256": "3ee1c5316db4a1dbd08854c8aeff8ab416b88c1a58463d7cb124f3d8a81237ad",
-      "bytes": 7168
+      "sha256": "5962b7c9f540836343f4781a20f3e339b66f98a37450954f91babe63e502e7bf",
+      "bytes": 7571
     },
     "docs/softwarex/response_to_revision.md": {
-      "sha256": "07fb5b0f0accd606b4c9fd6585337a93f14aae3239fa6e606aa16f54db78bb55",
-      "bytes": 17576
+      "sha256": "7a4e7bb440bd3596067b2c6e87e6e552e8801eac99511d70554f765fb97ff895",
+      "bytes": 19310
     },
     "docs/softwarex/CODE_OCEAN_CAPSULE.md": {
-      "sha256": "abdb9794bab95d963e3a968956b566b82c9f6b770479e4cb712081f9128cc480",
-      "bytes": 14681
+      "sha256": "eb61a045e1f55bfc4858e3d8e57ee47b5ca7e3f93fa47f7732aee16a685c1aa8",
+      "bytes": 14782
     },
     "docs/softwarex/FINAL_HUMAN_GATES.md": {
-      "sha256": "e7cc7b791983d2a254313fb5c3ee61eb91f9cc101f4bedfb0c6015422fd1c2c8",
-      "bytes": 4182
+      "sha256": "82c227a8420f32cc81b1286fa0501a9138dfa30fe361c098cfa7482fa6aa4422",
+      "bytes": 4579
     },
     "docs/softwarex/FINAL_REVISION_REPORT.md": {
       "sha256": "66ac980efe8d43e23e99f64aa371b87e184cc733bf0f598627a7a9d4a1049c2f",
@@ -170,6 +170,50 @@
     "docs/softwarex/generated/code_ocean/reproduction_manifest_662c0b40f24f.json": {
       "sha256": "6a91655911ca46863f90124c06f1d2a0e454bca36b12a5c06c3dd1a21f66666e",
       "bytes": 3601
+    },
+    "docs/softwarex/generated/verification.json": {
+      "sha256": "216c488973dc633ee3e061c08191bc305f28b2af0bb8cfd6e6e3ad1fa45ae177",
+      "bytes": 5312
+    },
+    "docs/softwarex/generated/code_ocean/reproduction_manifest_f4b393a90d7e.json": {
+      "sha256": "0182ac5a0f75b259c3c78e4890b291db61446cf37ecd896025daf1416ba5f8ca",
+      "bytes": 3601
+    },
+    "docs/softwarex/generated/verification-logs/backend.log": {
+      "sha256": "ddb0ddced80fcc15af53ee491a76911d3e43a2e8017f848115b83962dcf69e52",
+      "bytes": 17068
+    },
+    "docs/softwarex/generated/verification-logs/ai_service.log": {
+      "sha256": "7af7ed3a05c218760f1fc20ee2c8e426f696d401b6788bbe4000855a85f96298",
+      "bytes": 1077
+    },
+    "docs/softwarex/generated/verification-logs/frontend_lint.log": {
+      "sha256": "d01776d4ac2a7d4982989bf22f7202b553b5aebe57369288095e747bec29a48f",
+      "bytes": 37
+    },
+    "docs/softwarex/generated/verification-logs/frontend_build.log": {
+      "sha256": "1209b3810706d10c0b55a2a3e77bf3f223e5e48c423d483d9f0d71c1c55f951b",
+      "bytes": 3735
+    },
+    "docs/softwarex/generated/verification-logs/integration.log": {
+      "sha256": "c4e6b264d59968e3afe4ceb7645fb52084b21ffd1118af56df359b9a5f96ec9a",
+      "bytes": 13822
+    },
+    "docs/softwarex/generated/verification-logs/security.log": {
+      "sha256": "877a37c982639143205ead32c07f7fb901ad5a22fd255891c4b23252e9ed55f7",
+      "bytes": 15769
+    },
+    "docs/softwarex/generated/verification-logs/benchmarks.log": {
+      "sha256": "9e0f3df7aae86a7adcb5bfe694847c967a8e3a3e0dc6177ffceb4252135df4a3",
+      "bytes": 13609
+    },
+    "docs/softwarex/generated/verification-logs/clean_docker.log": {
+      "sha256": "dfd15861dbb0048667bff95b308196c3fe1b16953201a1c4aa74fdb44d48ce4d",
+      "bytes": 1399
+    },
+    "docs/softwarex/generated/verification-logs/playwright.log": {
+      "sha256": "60148006a50a8d5c179c89695cd794b27cf90e0b9b535e2775b1be6f566631f2",
+      "bytes": 2258
     }
   }
 }

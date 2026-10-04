@@ -1,19 +1,19 @@
 {
   "version": "v1.0.5",
-  "release_date": "2026-10-03",
-  "git_commit": null,
+  "release_date": "2026-10-04",
+  "git_commit": "f4b393a90d7e3fc0701c82d3c6bd28c41708edb4",
   "zenodo_doi": "10.5281/zenodo.23108532",
   "zenodo_url": "https://zenodo.org/records/23108532",
-  "archive_sha256": null,
+  "archive_sha256": "81f995e93a5c4555221a5017022657e9795f142e10c64f0c1fc9f4147bb5a05f",
   "source_repository": "https://github.com/CSE-3200-System-Project/Medora",
   "code_ocean": {
-    "capsule_url": null,
-    "doi": null,
-    "version": null,
-    "run_id": null,
-    "source_commit": null,
-    "manifest_path": null,
-    "manifest_sha256": null
+    "capsule_url": "https://codeocean.com/capsule/7570240/tree/v3",
+    "doi": "10.24433/CO.6708964.v3",
+    "version": "v3",
+    "run_id": "968847",
+    "source_commit": "f4b393a90d7e3fc0701c82d3c6bd28c41708edb4",
+    "manifest_path": "docs/softwarex/generated/code_ocean/reproduction_manifest_f4b393a90d7e.json",
+    "manifest_sha256": "0182ac5a0f75b259c3c78e4890b291db61446cf37ecd896025daf1416ba5f8ca"
   },
   "author_decisions": {
     "medicine_content_review": {
@@ -53,6 +53,6 @@
     "note": "Immutable v1.0.4 GitHub/Zenodo archive and matching Code Ocean v2 run; superseded because the auto-imported archive retained stale internal release metadata and historical receipts."
   },
   "archive_note": "archive_path is the file downloaded back from the published Zenodo record; SHA-256 and the public Zenodo MD5 were verified by record_zenodo_archive.py.",
-  "archive_path": null,
-  "zenodo_file_md5": null
+  "archive_path": "dist/v105/zenodo-downloaded-Medora-v1.0.5.zip",
+  "zenodo_file_md5": "8113cdb265f229dd6c125a2be5ec125d"
 }
