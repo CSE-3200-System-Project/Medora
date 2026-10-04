@@ -200,6 +200,13 @@ def finalize_archive_identity(archive_path: Path, version: str, commit: str, met
     identity = evidence.setdefault("release_identity", {})
     identity.update(version=version, git_commit=commit, zenodo_doi=metadata["zenodo_doi"])
     identity.pop("archive_sha256", None)
+    # A capsule receipt from another source commit belongs to that release, not this one;
+    # the current receipt is added below.
+    current_receipt = capsule_manifest_path.replace("\\", "/")
+    for relative in [r for r in evidence.get("artifacts", {})
+                     if re.fullmatch(r"docs/softwarex/generated/code_ocean/reproduction_manifest_[0-9a-f]{12}\.json", r)
+                     and r != current_receipt]:
+        del evidence["artifacts"][relative]
     for relative, item in evidence.get("artifacts", {}).items():
         path = member_path(str(relative).replace("\\", "/"))
         if path not in members:

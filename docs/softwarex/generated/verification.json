@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0.0",
-  "git_commit": "7a7dae6c7fd4924aab6be5f93980e441c0b3aa78",
+  "git_commit": "f4b393a90d7e3fc0701c82d3c6bd28c41708edb4",
   "checks": {
     "backend": {
       "status": "passed",
       "command": [
-        "F:\\CODE\\System-Project\\Medora\\backend\\venv\\Scripts\\python.exe",
+        "F:/CODE/System-Project/Medora/backend/venv/Scripts/python.exe",
         "-m",
         "pytest",
         "-c",
@@ -13,16 +13,16 @@
         "tests/unit/backend"
       ],
       "exit_code": 0,
-      "started_at": "2026-08-08T03:57:21.707438+00:00",
-      "finished_at": "2026-08-08T03:57:28.762565+00:00",
-      "duration_seconds": 7.055,
+      "started_at": "2026-10-02T19:41:40.246370+00:00",
+      "finished_at": "2026-10-02T19:41:50.643463+00:00",
+      "duration_seconds": 10.397,
       "log": "docs/softwarex/generated/verification-logs/backend.log",
-      "log_sha256": "859fa949cda1df873abe3b22ecca5a122fc12f82f89ef89a85d6d32877e51c84"
+      "log_sha256": "ddb0ddced80fcc15af53ee491a76911d3e43a2e8017f848115b83962dcf69e52"
     },
     "ai_service": {
       "status": "passed",
       "command": [
-        "F:\\CODE\\System-Project\\Medora\\ai_service\\venv\\Scripts\\python.exe",
+        "F:/CODE/System-Project/Medora/ai_service/venv/Scripts/python.exe",
         "-m",
         "pytest",
         "-c",
@@ -30,75 +30,11 @@
         "tests/unit/ai_service"
       ],
       "exit_code": 0,
-      "started_at": "2026-08-08T03:57:29.042418+00:00",
-      "finished_at": "2026-08-08T03:57:48.704812+00:00",
-      "duration_seconds": 19.662,
+      "started_at": "2026-10-02T19:41:50.929874+00:00",
+      "finished_at": "2026-10-02T19:42:05.794454+00:00",
+      "duration_seconds": 14.865,
       "log": "docs/softwarex/generated/verification-logs/ai_service.log",
-      "log_sha256": "afa47c5231798d031c03cfbf9b4a062217b0eb70f40a296b458aab6d5107f4d5"
-    },
-    "integration": {
-      "status": "passed",
-      "command": [
-        "F:\\CODE\\System-Project\\Medora\\backend\\venv\\Scripts\\python.exe",
-        "-m",
-        "pytest",
-        "-c",
-        "tests/pytest.backend.ini",
-        "tests/integration/backend"
-      ],
-      "exit_code": 0,
-      "started_at": "2026-08-08T03:57:48.966153+00:00",
-      "finished_at": "2026-08-08T03:58:22.918504+00:00",
-      "duration_seconds": 33.952,
-      "log": "docs/softwarex/generated/verification-logs/integration.log",
-      "log_sha256": "8a224a33e15f4ae8caf53863dd4114313e2ab3775917a198fc4da77b70eba1fc"
-    },
-    "security": {
-      "status": "passed",
-      "command": [
-        "F:\\CODE\\System-Project\\Medora\\backend\\venv\\Scripts\\python.exe",
-        "-m",
-        "pytest",
-        "-c",
-        "tests/pytest.backend.ini",
-        "tests/security"
-      ],
-      "exit_code": 0,
-      "started_at": "2026-08-08T03:58:23.180423+00:00",
-      "finished_at": "2026-08-08T03:59:19.536328+00:00",
-      "duration_seconds": 56.356,
-      "log": "docs/softwarex/generated/verification-logs/security.log",
-      "log_sha256": "52d898ef95a690eca31a6bc6a20fc83c40c36ec797f1d8c047510e6b42d019d9"
-    },
-    "benchmarks": {
-      "status": "passed",
-      "command": [
-        "F:\\CODE\\System-Project\\Medora\\backend\\venv\\Scripts\\python.exe",
-        "-m",
-        "pytest",
-        "-c",
-        "tests/pytest.backend.ini",
-        "tests/performance/test_booking_contention_release.py"
-      ],
-      "exit_code": 0,
-      "started_at": "2026-08-08T03:59:19.798393+00:00",
-      "finished_at": "2026-08-08T04:00:46.967559+00:00",
-      "duration_seconds": 87.169,
-      "log": "docs/softwarex/generated/verification-logs/benchmarks.log",
-      "log_sha256": "85efba35553cbce5c2a1a4f362c20dce9927a853bc841ba7bbec1b2bafb5c63a"
-    },
-    "clean_docker": {
-      "status": "passed",
-      "command": [
-        "bash",
-        "tools/release/validate_clean_containers.sh"
-      ],
-      "exit_code": 0,
-      "started_at": "2026-08-08T04:00:47.216007+00:00",
-      "finished_at": "2026-08-08T04:01:08.865725+00:00",
-      "duration_seconds": 21.65,
-      "log": "docs/softwarex/generated/verification-logs/clean_docker.log",
-      "log_sha256": "6eb12a6c75dca2c90894c655991efda9cee95e2734c19c168b37369ea844257c"
+      "log_sha256": "7af7ed3a05c218760f1fc20ee2c8e426f696d401b6788bbe4000855a85f96298"
     },
     "frontend_lint": {
       "status": "passed",
@@ -108,9 +44,9 @@
         "cd frontend && npm run lint"
       ],
       "exit_code": 0,
-      "started_at": "2026-08-08T04:01:09.114699+00:00",
-      "finished_at": "2026-08-08T04:01:36.299920+00:00",
-      "duration_seconds": 27.185,
+      "started_at": "2026-10-02T19:29:17.395379+00:00",
+      "finished_at": "2026-10-02T19:29:58.442213+00:00",
+      "duration_seconds": 41.047,
       "log": "docs/softwarex/generated/verification-logs/frontend_lint.log",
       "log_sha256": "d01776d4ac2a7d4982989bf22f7202b553b5aebe57369288095e747bec29a48f"
     },
@@ -122,11 +58,75 @@
         "cd frontend && npm run build"
       ],
       "exit_code": 0,
-      "started_at": "2026-08-08T04:01:36.575483+00:00",
-      "finished_at": "2026-08-08T04:02:29.307292+00:00",
-      "duration_seconds": 52.732,
+      "started_at": "2026-10-02T19:30:03.527101+00:00",
+      "finished_at": "2026-10-02T19:33:26.854727+00:00",
+      "duration_seconds": 203.328,
       "log": "docs/softwarex/generated/verification-logs/frontend_build.log",
-      "log_sha256": "51f01928d4367a60b6fad87066ff66254a10a9549121d6245622658f674138d9"
+      "log_sha256": "1209b3810706d10c0b55a2a3e77bf3f223e5e48c423d483d9f0d71c1c55f951b"
+    },
+    "integration": {
+      "status": "passed",
+      "command": [
+        "F:/CODE/System-Project/Medora/backend/venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "-c",
+        "tests/pytest.backend.ini",
+        "tests/integration/backend"
+      ],
+      "exit_code": 0,
+      "started_at": "2026-10-02T19:42:06.375608+00:00",
+      "finished_at": "2026-10-02T19:43:00.262967+00:00",
+      "duration_seconds": 53.887,
+      "log": "docs/softwarex/generated/verification-logs/integration.log",
+      "log_sha256": "c4e6b264d59968e3afe4ceb7645fb52084b21ffd1118af56df359b9a5f96ec9a"
+    },
+    "security": {
+      "status": "passed",
+      "command": [
+        "F:/CODE/System-Project/Medora/backend/venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "-c",
+        "tests/pytest.backend.ini",
+        "tests/security"
+      ],
+      "exit_code": 0,
+      "started_at": "2026-10-02T19:43:00.452834+00:00",
+      "finished_at": "2026-10-02T19:43:52.053893+00:00",
+      "duration_seconds": 51.601,
+      "log": "docs/softwarex/generated/verification-logs/security.log",
+      "log_sha256": "877a37c982639143205ead32c07f7fb901ad5a22fd255891c4b23252e9ed55f7"
+    },
+    "benchmarks": {
+      "status": "passed",
+      "command": [
+        "F:/CODE/System-Project/Medora/backend/venv/Scripts/python.exe",
+        "-m",
+        "pytest",
+        "-c",
+        "tests/pytest.backend.ini",
+        "tests/performance/test_booking_contention_release.py"
+      ],
+      "exit_code": 0,
+      "started_at": "2026-10-02T19:43:52.276231+00:00",
+      "finished_at": "2026-10-02T19:44:57.280858+00:00",
+      "duration_seconds": 65.005,
+      "log": "docs/softwarex/generated/verification-logs/benchmarks.log",
+      "log_sha256": "9e0f3df7aae86a7adcb5bfe694847c967a8e3a3e0dc6177ffceb4252135df4a3"
+    },
+    "clean_docker": {
+      "status": "passed",
+      "command": [
+        "bash",
+        "tools/release/validate_clean_containers.sh"
+      ],
+      "exit_code": 0,
+      "started_at": "2026-10-02T19:44:57.500428+00:00",
+      "finished_at": "2026-10-02T19:52:15.152444+00:00",
+      "duration_seconds": 437.652,
+      "log": "docs/softwarex/generated/verification-logs/clean_docker.log",
+      "log_sha256": "dfd15861dbb0048667bff95b308196c3fe1b16953201a1c4aa74fdb44d48ce4d"
     },
     "playwright": {
       "status": "passed",
@@ -136,11 +136,11 @@
         "cd tests/e2e && set -a && . ./.env.e2e.local && set +a && E2E_BASE_URL=http://127.0.0.1:3000 npx playwright test --workers=1 --reporter=list"
       ],
       "exit_code": 0,
-      "started_at": "2026-08-08T04:02:53.725159+00:00",
-      "finished_at": "2026-08-08T04:03:40.019698+00:00",
-      "duration_seconds": 46.295,
+      "started_at": "2026-10-02T20:07:58.193051+00:00",
+      "finished_at": "2026-10-02T20:08:38.144873+00:00",
+      "duration_seconds": 39.952,
       "log": "docs/softwarex/generated/verification-logs/playwright.log",
-      "log_sha256": "babcc86deb91d7c759672f019fd89255a9b770486fe47c4b8549520f0c64bafe"
+      "log_sha256": "60148006a50a8d5c179c89695cd794b27cf90e0b9b535e2775b1be6f566631f2"
     }
   }
 }

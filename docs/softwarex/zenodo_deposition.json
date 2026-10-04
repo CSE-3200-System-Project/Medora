@@ -1,7 +1,7 @@
 {
   "metadata": {
     "upload_type": "software",
-    "title": "Medora: A Bilingual, consent-gated AI-native healthcare management & consultation platform for Bangladesh",
+    "title": "Medora: A Consent-Aware Bilingual Platform for Healthcare Management and Consultation with Assistive AI",
     "creators": [
       {
         "name": "Siddiqui, Sarwad Hasan"
@@ -11,9 +11,12 @@
       },
       {
         "name": "Alam, Kazi Saeed"
+      },
+      {
+        "name": "Hossain, Sk. Imran"
       }
     ],
-    "description": "Medora is open-source research software that joins bilingual English and Bengali patient-held records and appointment coordination to a consent-gated assistive-AI layer of twenty-one endpoints. Its safety properties are structural rather than prompt-dependent: external model calls need a purpose-specific revocable grant and pass bilingual redaction and pseudonymisation, assistant navigation resolves through an immutable role-scoped registry that holds no administrative routes, and summary items can cite only records the backend supplied. Routing, consent, and red-flag detection involve no model. Underneath sits an open Bangladesh medicine reference of 7,389 drugs and 67,001 brands, built from five published datasets by a single script. Medora is not clinically validated and is not a medical device.",
+    "description": "Medora joins bilingual patient-held records, booking, and consent-gated assistive workflows. A historical deployed medicine reference remains distinct from the 44,226-row public S4/S5 reconstruction with row and field provenance. The combined optional detector/source bundle uses AGPL-3.0; publisher MIT and CC BY 4.0 notices remain attached to the medicine inputs. Private prescription images are excluded. Fixture and component results do not establish clinical effectiveness, national medicine-register completeness, or device approval.",
     "keywords": [
       "digital health",
       "assistive AI",
@@ -22,14 +25,19 @@
       "deterministic intent routing",
       "bilingual software"
     ],
-    "license": "mit",
-    "version": "v1.0.2",
-    "publication_date": "2026-08-08",
+    "license": "agpl-3.0-only",
+    "version": "v1.0.5",
+    "publication_date": "2026-10-04",
     "related_identifiers": [
       {
         "relation": "isSupplementTo",
-        "identifier": "https://github.com/CSE-3200-System-Project/Medora",
+        "identifier": "https://github.com/CSE-3200-System-Project/Medora/tree/v1.0.5",
         "scheme": "url"
+      },
+      {
+        "relation": "isSupplementTo",
+        "identifier": "10.24433/CO.6708964.v3",
+        "scheme": "doi"
       }
     ],
     "notes": "Research software. Not clinically validated, not a medical device, and not for clinical use. The archive contains source, evaluation harnesses, and the build script for the medicine reference. No patient images or records are included; see samples/DATA_USE_NOTICE.md."

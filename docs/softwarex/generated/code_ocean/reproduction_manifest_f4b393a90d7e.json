@@ -1,0 +1,56 @@
+{
+  "scope": "SoftwareX revision evidence only",
+  "source_commit": "f4b393a90d7e3fc0701c82d3c6bd28c41708edb4",
+  "source_tree": "88317991fe6098b8f7950349ecd081c3659cec6c",
+  "release_version": "v1.0.5",
+  "input_verification": {
+    "status": "all packaged inputs verified",
+    "source_commit": "f4b393a90d7e3fc0701c82d3c6bd28c41708edb4",
+    "source_tree": "88317991fe6098b8f7950349ecd081c3659cec6c",
+    "release_version": "v1.0.5",
+    "profiles": {
+      "detector": true,
+      "phi_inference": false,
+      "medicine": true
+    },
+    "source_manifest_sha256": "583c39ede61bea3149bcde7867b5a62aaaa37065fabcffbc061a2a504b8295a9"
+  },
+  "dependency_mode": "preinstalled",
+  "ai_provider": "deterministic mock",
+  "frozen_safety_report_executed_at": "2026-08-08T03:45:41.886027+00:00",
+  "safety_metrics": "frozen report copied from the source snapshot; focused tests check current code separately",
+  "booking_scope": "historical table preserved; 90 fresh-slot trials rerun in a native isolated PostgreSQL 16 capsule cluster and stored separately",
+  "current_safety_scope": "current-code mock/rule scoring stored separately from the historical baseline",
+  "extended_scope": "historical tables preserved; model_execution_coverage records included profiles actually executed; no live consent-scope provider rerun",
+  "model_execution": {
+    "phi_inference": {
+      "status": "not included",
+      "scope": "archived table only; no model inference reproduction claim"
+    },
+    "detector": {
+      "status": "executed",
+      "output_sha256": "f843e658555dbb11c5bde485747b84b1475dd01c9f1c9d013397d4d9945c8cb3",
+      "scope": "named parameter correspondence and synthetic-input diagnostics; raw predictions not asserted identical"
+    }
+  },
+  "artifacts": {
+    "safety_results.json": "0db1695b2661a4e7e4717bb1f0639b2c1a3cfb0d865bda5bf38b77010f82caf7",
+    "booking_results.json": "e0ae90c2d1ad38c9ad86ee24382bb21ee967a24c4c2ef39f25c64d10e8529908",
+    "safety_results.tex": "986e22cdf08e8d7fe1a7feff2e52816b90c212fe8f36ac3bcba28f35f4ea59d6",
+    "booking_results.tex": "61583558f406e148e68f300751e0d48b881982e575207f897ac7a2202b39d041",
+    "privacy_extension_results.json": "2b20b8c548c83b418b2a728fba7d3f92c1019b65f3fee6e195fdd4e67c51d45a",
+    "consent_scope_results.json": "6065965c21a2983950d48a76ad0ce8e25fce221b134fede9a96c0b78dea01bf0",
+    "extended_results.tex": "39bc7282cfec382a991dd8fea2e4614b5fea9f38b1d68b1e62063075eb84fc2a",
+    "fixture-tests.xml": "eeee4b6db631e4f891ec0561eaf5a2f6b44a87c333451c41d4d9b687f05ee548",
+    "archived_observation_verification.json": "a50c47ac602284ddf43bae90de72813afa54bb1577cb011591046447b7ce57b8",
+    "current_safety_results.json": "c60f3cff91db1e066a94ccc75ed332daa92fc8846d1ea5dfacb38ed14e3e98be",
+    "current_booking_results.json": "071d92becef3edb39238f9d598b61e628edab040cf35a498c37a8c704c391009",
+    "booking-tests.xml": "502f95fab4c184d713763e866b72179d286622ef9919d235e6f1c544a67b4e08",
+    "model_execution_coverage.json": "5c809d8954113440cbff2adc95019b5cced753be8d8e2c52cb03d94c01b12db8",
+    "requirements-resolved.txt": "808c3cc7e0beea4e89a4c8429826ff9bafc90b06623779478fbdbec6bedc74d0",
+    "capsule_input_verification.json": "38e668411061bb9f0a5f8cac7d34226c3e393b2e0f1171ad063405f6fbbb8696",
+    "current_medicine_rebuild.json": "9983864ea151789528ff071e3e85e60a27c5748db8fe1ab41cf4d3ea69c21ac6",
+    "current_detector_verification.json": "f843e658555dbb11c5bde485747b84b1475dd01c9f1c9d013397d4d9945c8cb3",
+    "detector-requirements-resolved.txt": "ff0368a9ad10c96a2ebbedbaf087bb9a4c3aad1ff0e15aeddb832a06afc1b6be"
+  }
+}
