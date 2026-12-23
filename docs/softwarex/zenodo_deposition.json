@@ -16,7 +16,7 @@
         "name": "Hossain, Sk. Imran"
       }
     ],
-    "description": "Medora joins bilingual patient-held records, booking, and consent-gated assistive workflows. A historical deployed medicine reference remains distinct from the 44,226-row public S4/S5 reconstruction with row and field provenance. The combined optional detector/source bundle uses AGPL-3.0; publisher MIT and CC BY 4.0 notices remain attached to the medicine inputs. Private prescription images are excluded. Fixture and component results do not establish clinical effectiveness, national medicine-register completeness, or device approval.",
+    "description": "Medora joins bilingual patient-held records, booking, and consent-gated assistive workflows. A historical deployed medicine reference remains distinct from the 44,226-row public S4/S5 reconstruction with row and field provenance. The combined optional detector/source bundle uses AGPL-3.0; publisher MIT and CC BY 4.0 notices remain attached to the medicine inputs. This archival correction excludes earlier raw OCR outputs and historical screenshots. The application source and reported experimental results are preserved. Fixture and component results do not establish clinical effectiveness, national medicine-register completeness, or device approval.",
     "keywords": [
       "digital health",
       "assistive AI",
@@ -26,20 +26,20 @@
       "bilingual software"
     ],
     "license": "agpl-3.0-only",
-    "version": "v1.0.5",
-    "publication_date": "2026-10-04",
+    "version": "v1.0.6",
+    "publication_date": "2026-12-24",
     "related_identifiers": [
       {
         "relation": "isSupplementTo",
-        "identifier": "https://github.com/CSE-3200-System-Project/Medora/tree/v1.0.5",
+        "identifier": "https://github.com/CSE-3200-System-Project/Medora/tree/v1.0.6",
         "scheme": "url"
       },
       {
-        "relation": "isSupplementTo",
-        "identifier": "10.24433/CO.6708964.v3",
+        "relation": "isSupplementedBy",
+        "identifier": "10.24433/CO.6708964.v7",
         "scheme": "doi"
       }
     ],
-    "notes": "Research software. Not clinically validated, not a medical device, and not for clinical use. The archive contains source, evaluation harnesses, and the build script for the medicine reference. No patient images or records are included; see samples/DATA_USE_NOTICE.md."
+    "notes": "Research software. The archive excludes identified historical OCR outputs and image-derived material. The current evaluation capsule is Code Ocean v7. Clinical performance requires independent validation."
   }
 }

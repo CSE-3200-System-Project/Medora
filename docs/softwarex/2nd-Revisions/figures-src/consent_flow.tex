@@ -1,0 +1,33 @@
+\begin{tikzpicture}[
+  font=\small,
+  flowbox/.style={draw, rounded corners=2pt, align=center,
+    text width=31mm, minimum height=20mm, inner sep=3pt, fill=white},
+  decision/.style={draw, diamond, aspect=2, align=center,
+    text width=24mm, minimum width=48mm, minimum height=24mm,
+    inner sep=1.5pt, fill=yellow!8},
+  flow/.style={-{Latex[length=2mm]}, thick},
+  branch/.style={font=\footnotesize, inner sep=1pt, fill=white}
+]
+% Position nodes from their borders so wrapped text cannot consume the gaps.
+\node[flowbox] (request) {Request: mode,\\provider, purpose\\and scopes};
+\node[decision, right=10mm of request] (local) {Local\\mode?};
+\node[flowbox, right=10mm of local] (localrun) {Run local engine;\\never escalate};
+\node[decision, below=10mm of local] (grant) {Matching\\active grant?};
+\node[flowbox] (deny) at (request |- grant) {Typed denial;\\explain consent;\\offer local path};
+\node[flowbox] (redact) at (localrun |- grant) {Apply controls\\for the selected\\media path};
+\node[flowbox, below=10mm of redact] (provider) {Call named\\provider; sanitized\\operational log};
+\node[flowbox] (draft) at (local |- provider) {Draft for review;\\no automatic\\writeback};
+
+\draw[flow] (request.east) -- (local.west);
+\draw[flow] (local.east) -- node[branch, above=2pt, midway]{yes} (localrun.west);
+\draw[flow] (local.south) -- node[branch, right=2pt, midway]{no} (grant.north);
+\draw[flow] (grant.east) -- node[branch, above=2pt, midway]{yes} (redact.west);
+\draw[flow] (grant.west) -- node[branch, above=2pt, midway]{no} (deny.east);
+\draw[flow] (redact.south) -- (provider.north);
+\draw[flow] (provider.west) -- (draft.east);
+
+% Reserve an outer lane for the local result, clear of every process box.
+\coordinate (local-bypass) at ([xshift=9mm]localrun.east);
+\coordinate (local-return) at ([yshift=-9mm]draft.south);
+\draw[flow] (localrun.east) -- (local-bypass) |- (local-return) -- (draft.south);
+\end{tikzpicture}

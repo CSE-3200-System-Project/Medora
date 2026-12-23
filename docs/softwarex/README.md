@@ -1,5 +1,7 @@
 # SoftwareX manuscript sources
 
+The current manuscript for v1.0.6 is in `2nd-Revisions/medora_softwarex_round2.tex`. Compile with pdfLaTeX. The evaluation is [Code Ocean v7](https://doi.org/10.24433/CO.6708964.v7). The archive correction and scope are documented in [ARCHIVE_CORRECTION.md](ARCHIVE_CORRECTION.md). Earlier manuscript sources and receipts below are historical.
+
 `medora_softwarex.tex` is the canonical revised manuscript used by the build and release
 checks. `Medora-Overleaf-First-Submission.tex` is now its aligned Overleaf working copy.
 Both contain the teacher-first merge; use either, not two different manuscript versions.

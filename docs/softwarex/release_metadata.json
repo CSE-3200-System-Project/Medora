@@ -1,19 +1,17 @@
 {
-  "version": "v1.0.5",
-  "release_date": "2026-10-04",
-  "git_commit": "f4b393a90d7e3fc0701c82d3c6bd28c41708edb4",
-  "zenodo_doi": "10.5281/zenodo.23108532",
-  "zenodo_url": "https://zenodo.org/records/23108532",
-  "archive_sha256": "81f995e93a5c4555221a5017022657e9795f142e10c64f0c1fc9f4147bb5a05f",
+  "version": "v1.0.6",
+  "release_date": "2026-12-24",
+  "zenodo_doi": "10.5281/zenodo.25578025",
+  "zenodo_url": "https://zenodo.org/records/25578025",
   "source_repository": "https://github.com/CSE-3200-System-Project/Medora",
   "code_ocean": {
-    "capsule_url": "https://codeocean.com/capsule/7570240/tree/v3",
-    "doi": "10.24433/CO.6708964.v3",
-    "version": "v3",
-    "run_id": "968847",
-    "source_commit": "f4b393a90d7e3fc0701c82d3c6bd28c41708edb4",
-    "manifest_path": "docs/softwarex/generated/code_ocean/reproduction_manifest_f4b393a90d7e.json",
-    "manifest_sha256": "0182ac5a0f75b259c3c78e4890b291db61446cf37ecd896025daf1416ba5f8ca"
+    "capsule_url": "https://codeocean.com/capsule/7570240/tree/v7",
+    "doi": "10.24433/CO.6708964.v7",
+    "version": "v7",
+    "scope": "Evaluation of the earlier released application and separate development replay; v1.0.6 is an archive correction with equivalent application source.",
+    "historical_evaluated_source_commit": "f4b393a90d7e3fc0701c82d3c6bd28c41708edb4",
+    "local_privacy_receipt_path": "docs/softwarex/generated/privacy-replay-receipt-v7.json",
+    "local_privacy_receipt_sha256": "5f3b3776f37ec900c654f5349043cc82daaa398075432f906595c016324e5480"
   },
   "author_decisions": {
     "medicine_content_review": {
@@ -39,20 +37,18 @@
       "scope": "Author-reported research consent and private Roboflow/local image storage; no image redistribution; no formal institutional ethics review obtained"
     }
   },
-  "verification_artifact": "docs/softwarex/generated/verification.json",
+  "verification_artifact": "docs/softwarex/generated/archive-correction-verification.json",
   "distribution_license": "AGPL-3.0-only",
   "zenodo_concept_doi": "10.5281/zenodo.21844459",
   "superseded_release": {
-    "version": "v1.0.4",
-    "zenodo_doi": "10.5281/zenodo.23105782",
-    "zenodo_url": "https://zenodo.org/records/23105782",
-    "git_commit": "662c0b40f24f7b4ab3b7f89959d1c23743a8c833",
-    "archive_sha256": "3c3add6fa1027782db9b0c98b6f6dd327963deda1ec4cf452c52dae2201714da",
-    "code_ocean_doi": "10.24433/CO.6708964.v2",
-    "code_ocean_run_id": "953279",
-    "note": "Immutable v1.0.4 GitHub/Zenodo archive and matching Code Ocean v2 run; superseded because the auto-imported archive retained stale internal release metadata and historical receipts."
+    "version": "v1.0.5",
+    "release_date": "2026-10-04",
+    "git_commit": "f4b393a90d7e3fc0701c82d3c6bd28c41708edb4",
+    "zenodo_doi": "10.5281/zenodo.23108532",
+    "zenodo_url": "https://zenodo.org/records/23108532",
+    "archive_sha256": "81f995e93a5c4555221a5017022657e9795f142e10c64f0c1fc9f4147bb5a05f",
+    "zenodo_file_md5": "8113cdb265f229dd6c125a2be5ec125d"
   },
-  "archive_note": "archive_path is the file downloaded back from the published Zenodo record; SHA-256 and the public Zenodo MD5 were verified by record_zenodo_archive.py.",
-  "archive_path": "dist/v105/zenodo-downloaded-Medora-v1.0.5.zip",
-  "zenodo_file_md5": "8113cdb265f229dd6c125a2be5ec125d"
+  "archive_note": "The final archive binds the sanitized source commit to the new DOI. Earlier numerical results are retained. The archive checksum is supplied as a detached receipt.",
+  "historical_verification_artifact": "docs/softwarex/generated/verification.json"
 }

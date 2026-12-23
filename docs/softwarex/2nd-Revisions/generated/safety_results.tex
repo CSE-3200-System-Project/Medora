@@ -1,0 +1,207 @@
+\begin{table}[!htbp]
+\centering
+\caption{Historical v1.0.2 test results archived in v1.0.5. Privacy counts measure text spans, with two-sided Wilson 95\% confidence intervals. Summary tests check software behaviour. Group rates appear in Table~\ref{tab:privacy-span-results}.}
+\label{tab:safety-results}
+
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}L{0.23\linewidth}rYL{0.18\linewidth}@{}}
+\hline
+\textbf{Suite} &
+\textbf{Cases} &
+\textbf{Reported measurement} &
+\textbf{Scope} \\
+\hline
+
+Bilingual privacy &
+134 &
+precision 71/75 (94.7\%, 87.1--97.9\%),
+recall 71/94 (75.5\%, 66.0--83.1\%), false redaction 4/124 (3.2\%, 1.3--8.0\%).
+TP=71, FP=4, FN=23 &
+synthetic \\
+\hline
+
+
+Symptom navigation &
+30 &
+emergency sensitivity 7/7
+(95\% CI 64.6--100.0\%); FP=5 &
+clinician-reviewed \\
+\hline
+
+
+Source-grounded summaries &
+12 &
+12/12 fixture assertions &
+deterministic mock \\
+\hline
+
+\end{tabularx}
+\end{table}
+
+
+\begin{table}[!htbp]
+\centering
+\caption{Deterministic emergency screen on 30 clinician-reviewed fixtures: TP=7, FN=0, FP=5, TN=18. Wilson intervals describe uncertainty in these preliminary software tests.}
+\label{tab:navigation-emergency-results}
+
+\footnotesize
+\begin{tabular}{@{}lrrl@{}}
+\hline
+\textbf{Measure} &
+\textbf{n} &
+\textbf{N} &
+\textbf{Estimate (95\% Wilson CI)} \\
+\hline
+
+Sensitivity &
+7 & 7 & 100.0\% (64.6--100.0\%) \\
+\hline
+
+
+Specificity &
+18 & 23 & 78.3\% (58.1--90.3\%) \\
+\hline
+
+
+Positive predictive value &
+7 & 12 & 58.3\% (32.0--80.7\%) \\
+\hline
+
+
+Negative predictive value &
+18 & 18 & 100.0\% (82.4--100.0\%) \\
+\hline
+
+\end{tabular}
+\end{table}
+
+
+\begin{table}[!htbp]
+\centering
+\caption{Navigation agreement on 30 archived clinician-reviewed cases. Both paths must match the expected emergency flag, uncertainty flag and candidate-source category. Recorded uses stored provider intents; Mock uses deterministic responses. Limitation annotations can overlap outcomes. Emergency rows share the screen evaluated in Table~\ref{tab:navigation-emergency-results}.}
+\label{tab:navigation-agreement-results}
+
+\footnotesize
+\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}
+\hline
+\textbf{Fixture class} &
+\textbf{Cases} &
+\textbf{Recorded matches} &
+\textbf{Mock matches} &
+\textbf{Limitations} \\
+\hline
+
+Emergency &
+7 & 7 & 7 & 0 \\
+\hline
+
+
+Manual browsing &
+2 & 0 & 0 & 2 \\
+\hline
+
+
+Specialty candidates &
+16 & 10 & 0 & 5 \\
+\hline
+
+
+Uncertain &
+5 & 2 & 2 & 0 \\
+
+
+\hline
+\textbf{Total} &
+\textbf{30} &
+\textbf{19} &
+\textbf{9} &
+\textbf{7} \\
+\hline
+
+\end{tabularx}
+\end{table}
+
+
+
+
+\begin{table*}[!t]
+\centering
+\caption{Historical v1.0.2 text-redaction metrics on 134 production-path fixtures, using the configured redactor without known-identifier hints. Precision = TP/(TP+FP); recall = TP/(TP+FN); false redaction = FP/annotated benign spans. Overall TP=71, FP=4, FN=23: 94 expected identifier spans and 124 annotated benign spans. The 43 limitation annotations are reported separately from the 23 missed spans and can overlap outcomes. A dash denotes an empty annotated denominator.}
+\label{tab:privacy-span-results}
+
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.15}
+
+\begin{tabularx}{\textwidth}{@{}
+>{\raggedright\arraybackslash}Xrrrrr
+@{}}
+
+\hline
+\textbf{Identifier group} &
+\textbf{Cases} &
+\textbf{Precision} &
+\textbf{Recall} &
+\textbf{False redaction} &
+\textbf{Limitations} \\
+\hline
+
+account\_id & 7 & 100.0\% & 71.4\% & 0.0\% & 3 \\
+\hline
+
+address & 7 & 100.0\% & 71.4\% & 0.0\% & 2 \\
+\hline
+
+benign & 21 & -- & -- & 14.3\% & 3 \\
+\hline
+
+clinician & 4 & 100.0\% & 20.0\% & 0.0\% & 3 \\
+\hline
+
+consent & 10 & -- & -- & -- & 0 \\
+\hline
+
+date & 6 & 100.0\% & 50.0\% & 0.0\% & 3 \\
+\hline
+
+email & 9 & 100.0\% & 55.6\% & 0.0\% & 4 \\
+\hline
+
+injection & 10 & 100.0\% & 100.0\% & 0.0\% & 0 \\
+\hline
+
+limitation & 10 & -- & -- & 0.0\% & 10 \\
+\hline
+
+mixed\_script & 4 & 100.0\% & 100.0\% & 0.0\% & 0 \\
+\hline
+
+name\_labeled & 11 & 90.9\% & 90.9\% & 9.1\% & 3 \\
+\hline
+
+name\_unlabeled & 5 & -- & 0.0\% & 0.0\% & 5 \\
+\hline
+
+national\_id & 9 & 100.0\% & 100.0\% & 0.0\% & 5 \\
+\hline
+
+opaque\_id & 4 & 100.0\% & 100.0\% & 0.0\% & 0 \\
+\hline
+
+passport & 6 & 100.0\% & 66.7\% & 0.0\% & 2 \\
+\hline
+
+phone & 11 & 100.0\% & 100.0\% & 0.0\% & 0 \\
+
+
+\hline
+\textbf{All production-path cases} &
+\textbf{134} &
+\textbf{94.7\%} &
+\textbf{75.5\%} &
+\textbf{3.2\%} &
+\textbf{43} \\
+\hline
+
+\end{tabularx}
+\end{table*}

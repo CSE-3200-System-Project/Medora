@@ -1,0 +1,35 @@
+
+\begin{table}[!htbp]
+\centering
+\caption{Archived redaction comparison. Development results reuse the 134-case tuning set. The probe has 36 synthetic cases, with 36 identifier spans and 36 harmless spans. Recall has two-sided Wilson 95\% confidence intervals for each test population.}
+\label{tab:privacy-extension}
+
+\scriptsize
+\setlength{\tabcolsep}{3pt}
+
+\begin{tabular}{@{}llrrr@{}}
+\hline
+\textbf{Population} &
+\textbf{System} &
+\shortstack{\textbf{Precision}\\\textbf{(\%)}} &
+\shortstack{\textbf{Recall (\%)}\\\textbf{95\% CI}} &
+\shortstack{\textbf{False redaction}\\\textbf{(\%)}} \\
+\hline
+
+Development & Rules & 96.9 & 100.0 (96.1--100.0\%) & 2.4 \\
+\hline
+Development & MuRIL & 93.1 & 100.0 (96.1--100.0\%) & 5.6 \\
+\hline
+Development & Union & 93.1 & 100.0 (96.1--100.0\%) & 5.6 \\
+
+\hline
+
+Separate probe & Rules & 100.0 & 75.0 (58.9--86.2\%) & 0.0 \\
+\hline
+Separate probe & MuRIL & 100.0 & 97.2 (85.8--99.5\%) & 0.0 \\
+\hline
+Separate probe & Union & 100.0 & 100.0 (90.4--100.0\%) & 0.0 \\
+
+\hline
+\end{tabular}
+\end{table}

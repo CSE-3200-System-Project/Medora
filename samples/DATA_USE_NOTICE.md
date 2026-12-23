@@ -1,7 +1,16 @@
 # Prescription image data-use notice
 
-The 105 prescription images in this directory are **identifiable research material**.
-They retain patient and clinician names, registration numbers, clinic details, and dates.
+**Archive and scope clarification, 23 December 2026.** The authors report voluntary anonymous form submission, no deployment use of directly contributed images, and detector training attributed to public Roboflow data. The unfinished OCR register contains saved outputs for 34 unique records classified as direct contributions and 69 classified as dataset-sourced. These provisional classifications refer to offline development, with adjudication incomplete and detector-training membership unverified. The current prescription evaluation uses synthetic fixtures. A review found raw OCR-derived outputs in 726 files (including duplicates) in the deposited v1.0.5 archive, also bundled as a full source archive in the v6 capsule input. Original prescription images were withheld. Complete masking and permission for redistribution of the raw outputs remain unverified. The v1.0.6 archive excludes the identified historical output files. Access correction of the earlier deposits remains a separate matter. Earlier release-exclusion statements below describe the intended scope.
+
+This notice describes the historical 105-record prescription-image register. The
+source images are restricted research material. The original notice flagged names,
+registration numbers, clinic details, and dates as possible identifiers in the
+archived files. The authors report voluntary anonymous form submission and pre-masking
+for directly contributed prescriptions. Earlier accounts describe research-use permission.
+Complete masking and the scope of subsequent processing remain unverified. An audit found
+capture-date metadata in some archived copies. Upstream participant consent remains
+unverified. The current prescription software tests use independently rendered fictional
+fixtures. The corrected local extraction replay bypasses the historical detector.
 
 ## Provenance
 
@@ -9,8 +18,7 @@ The corpus is of **mixed provenance**. All 105 records were classified on 2026-0
 
 1. **Directly collected — 35 records** (`RX-0001..RX-0010`, `RX-0041..RX-0053`,
    `RX-0072..RX-0083`). Prescriptions belonging to the authors, their family members,
-   and neighbours who agreed to their use for this study. Consent was obtained directly
-   by the authors from the individuals concerned and was **verbal**, not written.
+   and neighbours. Volunteers chose to share these copies through an anonymous form.
 2. **Publicly released dataset — 70 records** (`RX-0011..RX-0040`, `RX-0054..RX-0071`,
    `RX-0084..RX-0105`). Obtained from the *Prescription Computer Vision Dataset* by
    Jannat, published on Roboflow Universe as `jannat-nmkds/prescription-3xf5s` v1
@@ -43,34 +51,23 @@ credit:
 > `jannat-nmkds/prescription-3xf5s` v1, licensed under CC BY 4.0.
 > <https://universe.roboflow.com/jannat-nmkds/prescription-3xf5s>
 
-A licence is a copyright permission, not a consent basis. CC BY 4.0 authorises
-redistribution of these images; it carries no evidence that the depicted patients agreed
-to any use. For that subset the authors are relying on an upstream publisher's licence
-and have no direct relationship with the data subjects. This is a limitation of the
-corpus and is stated as such in the manuscript.
+CC BY 4.0 provides copyright permissions. Participant consent, privacy rights and
+other research requirements must be assessed separately. The recovered v1 training
+export is identified in the detector provenance record, which cites a separate
+MedicalImage listing. File-level links between that export and this register remain unverified.
 
 ## Approval basis
 
 **No institutional review board or research ethics committee reviewed this collection.**
-The work was carried out as an undergraduate software project, and the consent basis is
-direct personal agreement, not an institutional approval reference. This is stated
-plainly rather than phrased in a way that would imply formal oversight.
+The work was carried out as an undergraduate software project. The authors document
+voluntary anonymous submission for the direct contributions.
 
-## Redistribution is an open decision
+## Research-use and release scope
 
-Consent given for use in a student project is **not** equivalent to informed consent for
-permanent, worldwide, irrevocable publication of a person's medical prescription.
-Redistribution scope is therefore not treated as settled by the consent already
-obtained. Before any public deposit, one of the following must hold:
-
-- explicit, documented consent from each depicted individual covering permanent public
-  archiving; or
-- the deposit is limited to de-identified Rx-region crops and derived annotations, with
-  the full images withheld; or
-- the images are placed under controlled access rather than open download.
-
-For the publicly sourced subset, the originating dataset's licence governs
-redistribution and must be recorded and honoured separately.
+The journal's prescription evaluation uses synthetic images. Any future sharing of corpus files or
+derived images needs its own assessment of identifiability, consent scope, and
+applicable permissions. For public-source images, record the publisher's licence
+and assess participant privacy separately.
 
 ## Scope of permitted use
 

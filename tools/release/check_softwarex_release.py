@@ -13,6 +13,11 @@ import urllib.request
 import zipfile
 from pathlib import Path
 
+if __package__:
+    from .archive_privacy import restricted_member_count
+else:
+    from archive_privacy import restricted_member_count
+
 ROOT = Path(__file__).resolve().parents[2]
 DOCS = ROOT / "docs" / "softwarex"
 PENDING = "RELEASE_PENDING"
@@ -164,6 +169,10 @@ def archive_member(archive: zipfile.ZipFile, relative_path: str, errors: list[st
 def check_archive_contents(archive_path: Path, metadata: dict, release_commit: str, errors: list[str]) -> None:
     try:
         with zipfile.ZipFile(archive_path) as archive:
+            restricted = restricted_member_count(archive)
+            if restricted:
+                fail(errors, f"archive contains {restricted} restricted historical files; do not distribute it")
+                return
             raw_metadata = archive_member(archive, "docs/softwarex/release_metadata.json", errors)
             if raw_metadata is None:
                 return

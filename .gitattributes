@@ -10,3 +10,17 @@ run text eol=lf
 # These two bytes are bound by the public medicine build manifest and capsule.
 data/medicine_reference/rebuild_corpus.py text eol=lf
 data/medicine_reference/Final_Medicine_Dataset.csv -text
+
+# Historic prescription OCR material belongs in restricted author storage.
+tests/benchmarks/prelabels export-ignore
+tests/benchmarks/provider_cache export-ignore
+tests/benchmarks/cache/ocr export-ignore
+tests/benchmarks/datasets/gpt_vision_drafts*.jsonl export-ignore
+tests/benchmarks/datasets/ocr_corpus_manifest.json export-ignore
+tests/benchmarks/provider_manifest.json export-ignore
+tests/benchmarks/reports/current/prelabels_*.log export-ignore
+docs/softwarex/imagesui export-ignore
+docs/softwarex/generated/dashboard_capture_receipt.json export-ignore
+docs/softwarex/figures-ui/ui_mobile_history.png export-ignore
+docs/softwarex/figures-ui/ui_prescription.png export-ignore
+docs/BCOLBD/Whitepaper/rendered-pages export-ignore

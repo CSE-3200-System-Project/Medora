@@ -2,24 +2,24 @@
   "schema_version": "1.0.0",
   "files": {
     "backend/requirements-release.txt": {
-      "sha256": "64d7bbf3b843fcc5fa45c59e7741f2b4377da39cb66a8658dd5d1311946b6f63",
-      "bytes": 747
+      "sha256": "9f47c3528efa16e4455234d0b9e611eb66882843f290cb6cc40297951b8186a5",
+      "bytes": 751
     },
     "ai_service/requirements-release.txt": {
       "sha256": "5dfbd4366419e72c8b37a451887f91c0b62eaaa769a1c3935b9e0fbc8bdfddfa",
       "bytes": 631
     },
     "tests/requirements-release.txt": {
-      "sha256": "7bf94e013dc4fc61e9768aec079d4ddc1a1b9429db0a6bcaff46022e159f5ba9",
-      "bytes": 200
+      "sha256": "70d3ebf490733196222e1ba87c93e66e46c1f55d990a05ba1c5a2d580bace6c3",
+      "bytes": 211
     },
     "frontend/package-lock.json": {
       "sha256": "973c78c5f1f370beea29aa96d2de656cb591be35ef8e78cbc29a35daf8b867be",
       "bytes": 613410
     },
     "tests/e2e/package-lock.json": {
-      "sha256": "0b3ac6cea6b67e91419310f7fed8e15b5f3a9ec2d98b130b97f2a8b96738848f",
-      "bytes": 2228
+      "sha256": "c59bbc39d564906f93ffbfff2d699ba7b2f19a2bb8e077922f9841d6334a1b4b",
+      "bytes": 2306
     },
     "backend/Dockerfile": {
       "sha256": "db4feb9f16d1955eedcc1a80dd31e6d712f038bd5186f1304c9e660647640e0b",
@@ -29,29 +29,21 @@
       "sha256": "941a4dfde4e3736a95bc8d712429e06d45c21be42c65d4a47f23ce8e7c8feca3",
       "bytes": 2255
     },
-    "tests/benchmarks/provider_manifest.json": {
-      "sha256": "4b74c6e80f2c07db69cc6ea3f2fcee996414357520c233c83da66f872671a071",
-      "bytes": 5380
-    },
-    "tests/benchmarks/datasets/ocr_corpus_manifest.json": {
-      "sha256": "307727be59970ba8c74f181e369a665ba010660ae51b41bcf097ae912c394aa8",
-      "bytes": 111590
-    },
     "ai_service/models/Yolo26s/AUTHOR_DISTRIBUTION_DECISION.md": {
-      "sha256": "340a957c0499c014a8623d3ebeb45e77c130760373c2696aa7396149d84166b1",
-      "bytes": 1743
+      "sha256": "097a9410da584d585665b3fcaebedc201063a0d417aba7aee4e457b0d138f90c",
+      "bytes": 3594
     },
     "ai_service/models/Yolo26s/COPYING.AGPL-3.0": {
-      "sha256": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0",
-      "bytes": 34523
+      "sha256": "e0eedba615d5cd1b986afb6c5b3a4b1ae33713e7e9dc74d19daec5e3221f9d2e",
+      "bytes": 35184
     },
     "ai_service/models/Yolo26s/DISTRIBUTION.md": {
-      "sha256": "5c83768d9fd9d08b708b37cc741112f7ab6a36fe748b8a7a5de50f56a3e7b73c",
-      "bytes": 1681
+      "sha256": "4135a23b129f29282869780522d4b004d09061bf9620181a4e3005e8c7fa56b7",
+      "bytes": 1708
     },
     "ai_service/models/Yolo26s/MODEL_CARD.md": {
-      "sha256": "4d71724288dcf750b7c41a3f89e59f0a4b2340f19e63301524bc4cf55569ae5b",
-      "bytes": 5668
+      "sha256": "6a51deea16b420662866d0166d60e5c6d5e25d9437dbafe6b35c357408e3096a",
+      "bytes": 7086
     },
     "ai_service/models/Yolo26s/training_recipe.sanitized.ipynb": {
       "sha256": "ae33f19121e386543609cabf633055c2f0b9745b9838d6b7d10e830cab46fe03",

@@ -21,6 +21,11 @@ import sys
 from pathlib import Path
 from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
+if __package__:
+    from .archive_privacy import restricted_member_count
+else:
+    from archive_privacy import restricted_member_count
+
 ROOT = Path(__file__).resolve().parents[2]
 DOCS = ROOT / "docs" / "softwarex"
 DIST = ROOT / "dist"
@@ -112,6 +117,9 @@ def finalize_archive_identity(archive_path: Path, version: str, commit: str, met
     prefix = archive_prefix(version)
     try:
         with ZipFile(archive_path, "r") as source:
+            restricted = restricted_member_count(source)
+            if restricted:
+                raise SystemExit(f"release archive contains {restricted} restricted historical files; do not distribute it")
             infos = source.infolist()
             members = {info.filename: (info, source.read(info.filename)) for info in infos if not info.is_dir()}
     except (OSError, KeyError) as exc:

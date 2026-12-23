@@ -1,3 +1,5 @@
+> **Archived release v1.0.6.** [Zenodo source archive](https://doi.org/10.5281/zenodo.25578025) · [Code Ocean evaluation](https://doi.org/10.24433/CO.6708964.v7). This archival correction excludes earlier raw OCR outputs and historical screenshots. The application source and measured results are unchanged from the evaluated version. See [archive correction](docs/softwarex/ARCHIVE_CORRECTION.md).
+
 <p align="center">
   <img src="frontend/public/icons/icon-192x192.png" width="92" alt="Medora logo">
 </p>
@@ -61,12 +63,11 @@ The platform combines:
 ### Mobile-first patient workflows
 
 <p align="center">
-  <img src="docs/softwarex/figures-ui/ui_mobile_consent.png" width="31%" alt="Per-doctor consent controls on mobile">
-  <img src="docs/softwarex/figures-ui/ui_mobile_assistant.png" width="31%" alt="Chorui patient-intake assistant on mobile">
-  <img src="docs/softwarex/figures-ui/ui_mobile_history.png" width="31%" alt="Longitudinal medical timeline on mobile">
+  <img src="docs/softwarex/figures-ui/ui_mobile_consent.png" width="45%" alt="Per-doctor consent controls on mobile">
+  <img src="docs/softwarex/figures-ui/ui_mobile_assistant.png" width="45%" alt="Chorui patient-intake assistant on mobile">
 </p>
 
-<p align="center"><sub>Per-doctor sharing · assistive patient intake · chronological record history</sub></p>
+<p align="center"><sub>Per-doctor sharing · assistive patient intake</sub></p>
 
 <details>
 <summary><strong>Open the complete interface gallery</strong></summary>
@@ -85,15 +86,9 @@ The platform combines:
   <img src="docs/softwarex/figures-ui/ui_ai_summary.png" width="49%" alt="Source-linked medical summary">
 </p>
 
-#### Prescription extraction is a review queue, not an authoritative write
-
-<p align="center">
-  <img src="docs/softwarex/figures-ui/ui_prescription.png" width="98%" alt="Prescription extraction and row-level review interface">
-</p>
-
 </details>
 
-All screenshots are research/demo surfaces. They show implemented interaction
+All screenshots use fictional local test fixtures. They show implemented interaction
 boundaries; they do not establish clinical safety or medical-device performance.
 
 ## What the system provides
@@ -172,7 +167,7 @@ flowchart TB
 | Learned PHI span recognition | Corpus, train/evaluate code, ONNX union runtime and regression gate complete | No weights; model and union metrics remain unavailable |
 | Administrative stewardship | Fail-closed scoped-role thin slice, two-person destructive actions, notifying L4 break-glass and destructive/break-glass evidence explorer complete | Canonical organizations, affiliations, DSAR, delegated grants, comprehensive legacy-action audit coverage and combined cross-table compliance exploration remain proposed |
 
-Read the [eight-page whitepaper](docs/BCOLBD/Whitepaper/medora_bcolbd_whitepaper.pdf),
+Read the [whitepaper](docs/BCOLBD/Whitepaper/medora_bcolbd_whitepaper.pdf),
 its [claim–evidence map](docs/BCOLBD/Whitepaper/claim-evidence-map.md), and the
 [adversarial self-review](docs/BCOLBD/Whitepaper/self-review.md).
 

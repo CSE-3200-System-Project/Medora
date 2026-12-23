@@ -1,0 +1,119 @@
+{
+  "source": "v1.0.5",
+  "frontend": "http://127.0.0.1:39121",
+  "fixture_api": "http://127.0.0.1:39122",
+  "synthetic": true,
+  "captures": [
+    {
+      "file": "ui_dashboard_en.png",
+      "sha256": "7b5136f2ba1e6ae3875949c95362e24d592bbf28f38a9b70edf94b9e131fd56d",
+      "route": "/patient/home",
+      "clip": {
+        "x": 139,
+        "y": 250,
+        "width": 1152,
+        "height": 718
+      }
+    },
+    {
+      "file": "ui_dashboard_bn.png",
+      "sha256": "bbbb987c6de4da8174d0713d4cf98e3fbddfa9ed6e5464332c914fd9a2955bea",
+      "route": "/patient/home",
+      "clip": {
+        "x": 139,
+        "y": 250,
+        "width": 1152,
+        "height": 738
+      }
+    },
+    {
+      "file": "ui_consent_sharing.png",
+      "sha256": "2ff641b65c53f2a4703225bff93258a3033f315dc0b39a81bd190b3a0cd639a2",
+      "route": "/patient/privacy",
+      "clip": {
+        "x": 8,
+        "y": 1417,
+        "width": 934,
+        "height": 903
+      }
+    },
+    {
+      "file": "ui_consent_audit.png",
+      "sha256": "02a3049d2b346d9ca65595657a792aa3749ba09dd6e761f45056737a5f36be71",
+      "route": "/patient/privacy",
+      "clip": {
+        "x": 8,
+        "y": 468,
+        "width": 774,
+        "height": 295
+      }
+    },
+    {
+      "file": "ui_mobile_consent.png",
+      "sha256": "4c045b8fbb7c17f1c74d351301d8c52bbbd2adbc7eb265273f29f6657796dd35",
+      "route": "/patient/privacy",
+      "clip": {
+        "x": 8,
+        "y": 1624,
+        "width": 374,
+        "height": 466
+      }
+    },
+    {
+      "file": "ui_ai_navigation.png",
+      "sha256": "8cfe2226a5a562cd397b8adb77f8698995ab0309bb74005a55cc615dc8bd483c",
+      "route": "/patient/find-doctor",
+      "clip": {
+        "x": 16,
+        "y": 489,
+        "width": 918,
+        "height": 666
+      }
+    },
+    {
+      "file": "ui_ai_summary.png",
+      "sha256": "e486d9aaf6c1d839b7ecd32a4fbe3eef04b4b9c0fd1f8fb563b52804c78b346c",
+      "route": "/doctor/patient/00000000-0000-4000-8000-000000000101",
+      "clip": {
+        "x": 65,
+        "y": 579,
+        "width": 820,
+        "height": 421
+      }
+    },
+    {
+      "file": "ui_mobile_assistant.png",
+      "sha256": "5d6286d5e06f89ff82e684c711928e940c6b227856155738ef952992b90da49a",
+      "route": "/patient/chorui-ai",
+      "clip": {
+        "x": 34,
+        "y": 373,
+        "width": 322,
+        "height": 400
+      }
+    }
+  ],
+  "requests": [
+    "GET /ai/assistant/conversations",
+    "GET /ai/doctor-patient-summary",
+    "GET /appointment/patient/previously-visited",
+    "GET /auth/me",
+    "GET /doctor/search",
+    "GET /health-data/doctor/patient/00000000-0000-4000-8000-000000000101/health",
+    "GET /notifications/unread-count",
+    "GET /patient-access/my-access-history",
+    "GET /patient-access/my-doctor-access",
+    "GET /patient-access/patient/00000000-0000-4000-8000-000000000101",
+    "GET /patient-data-sharing/doctors",
+    "GET /patient-data-sharing/doctors/00000000-0000-4000-8000-000000000102",
+    "GET /patient/dashboard",
+    "GET /privacy/processing-consents",
+    "GET /profile/patient/ai-access",
+    "GET /specialities/",
+    "OPTIONS /ai/assistant-chat",
+    "OPTIONS /ai/assistant/conversations",
+    "OPTIONS /ai/search",
+    "POST /ai/assistant-chat",
+    "POST /ai/search"
+  ]
+}

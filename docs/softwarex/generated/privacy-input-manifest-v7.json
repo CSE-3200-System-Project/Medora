@@ -1,0 +1,22 @@
+{
+  "archive_sha256": "41268fd7c74d709d2f6db9a306e0cb499f434599328e93c779900f43864e4786",
+  "files": {
+    "meddeid.zip": "efeaf896e1bf95a978f36c0ca9788fc47328bda9cb48cce6320315e803532e22",
+    "indicphi-eval.jsonl": "4ea0d15fa809512bd23d518f64c15d35034d9b3e731277da29500f38f0055f83",
+    "v5-redactor-inputs.zip": "85ba7ae05514889891c39478a0194cfa571fd53bf501eb940529dded9078c702",
+    "submission-evidence.zip": "c25ce7aa73d424b76df304d48dff68d9f1e87e45b0ca0c0f97dbf48bd4e79e7d",
+    "development.jsonl": "fb8267ae42c072d9d741f8ed34e05bf18fa3a4ec8c2ba3c7bbb177627392a79e",
+    "confirmation.jsonl": "80b3eca11dee00626de4e29767c0e93e94f4e9b769afc2af3bb7081cfb8d19a4",
+    "split-manifest.json": "fc0dafd6218e1e95ebdd7dc6c524a568faeb03a906ba1588e1c6bc318d256014",
+    "expected-results.json": "5f57e60300f39abfb19e50b5a9194f88bcb33ca86a5d22e9cecc21dd70e5e613",
+    "PRIVACY_CONFIGURATION_EVALUATION.md": "eebecf40939bb591d22294bcfe7c60a28d59cbe5d2341ee467229835db992af5",
+    "Apache-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "IndicPHI-LICENSE.txt": "0622e7c84d731fbab7e47a95c238dcb8fd9663a8141cc3b7cbd192da51240066",
+    "model/model.onnx": "56ddbe65bf90edf0d8a819d6d85ecd59c1a51c328e4e07f000a4d494cfb323b1",
+    "model/model.onnx.data": "aebcbfb5fea2638cd5d2124f3a0170e8e4c0a7c2cebe51a714e29834a16e0218",
+    "model/labels.json": "618b79ef89c83fbd77e87a74c53900f213dd22824dca8b53b9c86150206b688f",
+    "model/tokenizer.json": "7167a1ef04cfe3f48a70da3a7165892b49e936efcfdaa3877991a881ac75ed5a",
+    "model/admission.json": "0c480c3287c8c6569ef63d0b8f63db54bcb802f3cfbb718ddb95479cad0dbf93",
+    "released-redactor-source.zip": "9c5cc7013a931599b2ec1603ff23297a357b9f938bc047eed11cbb4f627c5458"
+  }
+}

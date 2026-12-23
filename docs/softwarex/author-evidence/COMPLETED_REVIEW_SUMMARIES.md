@@ -1,5 +1,7 @@
 # Author-supplied completed review summaries
 
+**Archive and scope clarification, 23 December 2026.** The authors report voluntary anonymous form submission, no deployment use of directly contributed images, and detector training attributed to public Roboflow data. The unfinished OCR register contains saved outputs for 34 unique records classified as direct contributions and 69 classified as dataset-sourced. These provisional classifications refer to offline development, with adjudication incomplete and detector-training membership unverified. The current prescription evaluation uses synthetic fixtures. A review found raw OCR-derived outputs in 726 files (including duplicates) in the deposited v1.0.5 archive, also bundled as a full source archive in the v6 capsule input. Original prescription images were withheld. Complete masking and permission for redistribution of the raw outputs remain unverified. The v1.0.6 archive excludes the identified historical output files. Access correction of the earlier deposits remains a separate matter. Earlier release-exclusion statements below describe the intended scope.
+
 Recorded 29 September 2026 from the authors' edited files in
 `dist/Medora-SoftwareX-Author-Evidence-Kit-ae14f0d47237/`. Those private originals
 must not be included in the public capsule, Overleaf ZIP or source release.
@@ -22,6 +24,26 @@ The approximately 100 reviewed entries are not represented as a fully itemized a
 dataset because no item-level review list was supplied.
 
 ## Prescription-image collection and research status
+
+**Evaluation scope, 22 December 2026.** The reported prescription localization,
+text parsing and extraction tests use author-generated fictional fixtures. The local
+extraction replay reproduced all corrected case scores with Medora's historical
+detector unavailable and its entry points disabled. Earlier collection accounts remain
+author reports. Masking coverage, source linkage and permission for subsequent processing
+remain incompletely verified, and no study-specific institutional determination has been obtained.
+
+**Collection clarification, 15 December 2026.** The authors described direct
+contributions as voluntary submissions through an anonymous form. The latest
+manuscript describes that procedure and masking before receipt. The earlier
+accounts below record the wording used at the time.
+
+**Collection clarification, 13 December 2026.** The authors report masking patient
+identities at collection for directly contributed prescriptions. The repository
+audit identified matching historical files and an offline metadata check found that
+some archived copies retained capture dates. The latest manuscript and response
+record this clarification, verbal research-use consent for direct contributions,
+limits of the public-source documentation, and the GitHub history cleanup. The
+earlier accounts below are retained as dated records.
 
 The authors record collection between December 2025 and June 2026, approximately
 98% public-source material and 2% friend/family contributions. These are reported proportions,

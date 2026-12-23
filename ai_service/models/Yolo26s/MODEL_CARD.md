@@ -1,5 +1,7 @@
 # Medora supplied YOLO26s prescription-region detector
 
+**Archive and scope clarification, 23 December 2026.** The authors report voluntary anonymous form submission, no deployment use of directly contributed images, and detector training attributed to public Roboflow data. The unfinished OCR register contains saved outputs for 34 unique records classified as direct contributions and 69 classified as dataset-sourced. These provisional classifications refer to offline development, with adjudication incomplete and detector-training membership unverified. The current prescription evaluation uses synthetic fixtures. A review found raw OCR-derived outputs in 726 files (including duplicates) in the deposited v1.0.5 archive, also bundled as a full source archive in the v6 capsule input. Original prescription images were withheld. Complete masking and permission for redistribution of the raw outputs remain unverified. The v1.0.6 archive excludes the identified historical output files. Access correction of the earlier deposits remains a separate matter. Earlier release-exclusion statements below describe the intended scope.
+
 ## Current artifacts and use
 
 Architecture: Ultralytics YOLO26s, object detection, seven labels in order: Date,
@@ -13,22 +15,27 @@ detection rows. Use the application's existing resize/coordinate mapping in
 
 - PT SHA-256: `5976dfe367bc4586b9c4c908570b03af17bfbacd1240ae52b8a615e9292f33a2`
 - ONNX SHA-256: `476ed2eaacaa8452ddc96a3a18e38b5cb60237c8cf14b78473cf314cecfdf2a8`
-- Corrected private notebook SHA-256:
-  `12f9afb0a406f9802b4c5b7830757d46283f9ac0b3ed1083d7b05d2811c0e0e3`
+- Private v1 training notebook SHA-256:
+  `75435c7dbb16e52a5e5a9675ed7bf4c546b1f27e38e47e7ed9c0c05395d9c88e`
 
 Checksums were recorded prospectively, not at training. Copying the same bytes from Colab
-does not change their checksum; retraining or a new export may change it. No retraining is
-needed to retain or distribute these exact artifacts.
+does not change their checksum. Retraining or a new export may change it. Permission for
+retention and distribution requires its own assessment.
+
+**22 December 2026 evaluation clarification.** The historical checkpoint remains recorded
+in the archived software. The reported synthetic local OCR correction uses a detector-free
+path. A network-disabled replay reproduced v6 extraction scores with no Medora detector
+weights mounted and detector entry points disabled. The submission supplement contains the
+verification receipt and training-lineage addendum.
 
 ## Training recipe and dataset availability
 
-The author identifies workspace project `prescription-oeiss-f5hvb-v8dd2`, version 2:
-4,805 training, 513 validation and 128 test generated images; the provided dashboard
-lists 1,641 project images before version generation. Preprocessing: auto-orient,
-640×640 stretch, contrast stretching. Roboflow training augmentation: five outputs per
-training example, ±15° rotation/shear, grayscale 4%, hue ±5°, brightness ±15%, blur
-up to 0.1 px, noise up to 0.1% and 10-px motion blur. These are author-provided version
-settings, not a independently recovered hash of the private export.
+The released checkpoint matches the run logged with
+`Prescription.v1-version-01_test.yolo26.zip`. The recovered Roboflow version 1 export
+contains 5,768 training, 96 validation and 64 test images. Its SHA-256 is
+`dbbf00f2286b7bd1b0384af2d41187516a651e0ccbd7515cab2a8bd518d02441`.
+Its export notes record auto-orientation, 640×640 fitting with white padding, contrast
+stretching and four generated variants per training source image.
 
 The notebook logs Colab NVIDIA T4, Python 3.12.12, PyTorch 2.10.0+cu128, Ultralytics
 8.4.21, 40 epochs, 640-pixel input, batch 16, seed 0 and deterministic training. Supplied
@@ -36,11 +43,13 @@ PT metadata independently records 8.4.21, detect/yolo26s, epochs 40, batch 16, i
 size 640, seed 0, deterministic true and `/content/datasets/data.yaml`. That path does
 not itself identify a Roboflow version.
 
-The PT embedded date is 2026-03-08; the author's v2 dashboard says generated
-2026-03-09. Clock/time-zone or different-run explanations have not been established.
-The public documentation therefore distinguishes author-reported dataset lineage from
-observed checkpoint metadata, rather than treating the notebook as a contemporaneous
-artifact attestation.
+The v1 notebook log names the archive and records 96 validation images with 1,290
+annotations, matching the recovered files. All four logged validation metrics agree
+with the released checkpoint's trace across all 40 epochs at the displayed precision.
+The notebook recorded the export name and split counts. The archive checksum was
+computed during recovery. The v2 notebook and its 4,805/513/128 split match a separate
+checkpoint, `Yolo26s-prescription-5-dataset-2.pt`, with a different checksum. The
+sanitized recipe in this directory is derived from the v1 notebook.
 
 ## Prospective verification and limitations
 
@@ -57,12 +66,11 @@ confidence-vector differences are below 9×10^-8 in these probes. Consequently
 full prediction equivalence is not claimed. The report retains both positive parameter
 agreement and negative raw-output agreement; it is not an accuracy benchmark.
 
-The notebook validation log (P 0.943, R 0.938, mAP50 0.964, mAP50–95 0.647) and the
-supplied PT's embedded metrics (P 0.9621, R 0.95353, mAP50 0.97719, mAP50–95 0.68073)
-are separate historical records. Their different values are not reconciled by assuming
-the same run or split. Neither is presented as freshly measured accuracy of the released
-ONNX or as a result on the 128-image test split. No held-out accuracy, independent
-source-split validation, clinical utility or handwriting-recognition accuracy is claimed.
+The v1 checkpoint's embedded precision of 0.96210, recall of 0.95353, mAP50 of
+0.97719 and mAP50–95 of 0.68073 describe its historical validation split. The v2
+notebook's metrics belong to the separate v2 run. The article reports the released
+ONNX check and OCR scores on rendered fixtures. The historical test splits and
+clinical handwriting are outside the reported measurements.
 
 Intended use: experimental research integration, with mandatory user review of extracted
 medication text. Handwritten OCR remains the paper's negative finding. See

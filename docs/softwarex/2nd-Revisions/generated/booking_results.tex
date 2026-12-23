@@ -1,0 +1,36 @@
+\begin{table}[!htbp]
+\centering
+\caption{Booking latency (ms) for separate Windows 11 runs with an in-process ASGI client. Historical PostgreSQL 16.15 (Docker 29.6.2) and repeat PostgreSQL 16.16 (Docker 29.9.2) runs excluded one warm-up per level and passed 30 fresh-slot trials per level. ASGI timings include conflicts. Outbox timing ends at processing. Percentiles describe each environment. The supplement gives raw timings and trial-bootstrap intervals.}
+\label{tab:booking-results}
+
+\footnotesize
+\setlength{\tabcolsep}{1.5pt}
+
+\begin{tabular}{@{}rrlrrrrr@{}}
+\hline
+\textbf{Attempts} &
+\textbf{Trials} &
+\textbf{Stage} &
+\textbf{n} &
+\textbf{Hist. p50} &
+\textbf{Hist. p95} &
+\textbf{Hist. p99} & \textbf{Repeat p95} \\
+\hline
+
+2 & 30 / 30 & ASGI response & 60 & 24.6 & 26.8 & 31.4 & \RoundBookingRequestTwo{} \\
+\hline
+  &         & Outbox & 30 & 44.2 & 51.7 & 54.2 & \RoundBookingOutboxTwo{} \\
+
+\hline
+10 & 30 / 30 & ASGI response & 300 & 246.1 & 380.5 & 396.2 & \RoundBookingRequestTen{} \\
+\hline
+   &         & Outbox & 30 & 377.8 & 428.4 & 452.0 & \RoundBookingOutboxTen{} \\
+
+\hline
+50 & 30 / 30 & ASGI response & 1500 & 860.2 & 1028.8 & 1094.0 & \RoundBookingRequestFifty{} \\
+\hline
+   &         & Outbox & 30 & 897.0 & 1003.4 & 1035.0 & \RoundBookingOutboxFifty{} \\
+
+\hline
+\end{tabular}
+\end{table}

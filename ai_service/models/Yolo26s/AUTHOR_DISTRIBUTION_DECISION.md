@@ -1,5 +1,19 @@
 # Author-supplied distribution decision — 28 September 2026
 
+**Archive and scope clarification, 23 December 2026.** The authors report voluntary anonymous form submission, no deployment use of directly contributed images, and detector training attributed to public Roboflow data. The unfinished OCR register contains saved outputs for 34 unique records classified as direct contributions and 69 classified as dataset-sourced. These provisional classifications refer to offline development, with adjudication incomplete and detector-training membership unverified. The current prescription evaluation uses synthetic fixtures. A review found raw OCR-derived outputs in 726 files (including duplicates) in the deposited v1.0.5 archive, also bundled as a full source archive in the v6 capsule input. Original prescription images were withheld. Complete masking and permission for redistribution of the raw outputs remain unverified. The v1.0.6 archive excludes the identified historical output files. Access correction of the earlier deposits remains a separate matter. Earlier release-exclusion statements below describe the intended scope.
+
+**Training provenance update, 13 December 2026.** The recovered v1 export and notebook
+identify the run that produced the released checkpoint. All 40 validation epochs match
+the v1 trace. The v2 notebook and export referenced in the original decision belong to a
+separate checkpoint. See [the model card](MODEL_CARD.md) for the recovered split counts,
+archive checksum and verification scope.
+
+**Current evaluation scope.** The earlier distribution decision records the
+corresponding author's authorization to release the supplied weights. No independently
+issued institutional decision or complete source-permission record has been verified.
+The corrected local prescription extraction uses fictional test inputs and reproduces
+its scores without the historical weights.
+
 The corresponding author has identified the supplied PT and ONNX artifacts as the
 project's prescription-region detector, identified the corrected training notebook and
 Roboflow workspace dataset version 2, and explicitly instructed that the detector weights
